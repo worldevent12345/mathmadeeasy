@@ -1,0 +1,6 @@
+{
+  "name": "Math Made Easy",
+  "description": "AI Math Solver & Learning - Solve math problems from photos, step-by-step solutions, geometry recognition, complete curriculum, and offline calculators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
